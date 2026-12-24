@@ -1,0 +1,245 @@
+# MoveSettings.txt - BẢNG ĐÒN (sửa bằng Notepad, lưu lại, rồi bấm R trong game)
+# Mỗi dòng:  Tên đòn | Sát thương | Các đòn dùng để counter (cách nhau bằng dấu ;) | Độ dễ bị counter A | Mô tả | Ném ra
+# - Tên đòn phải đúng như trong game (không phân biệt hoa thường). Dòng bắt đầu bằng # hoặc [ là chú thích.
+# - Sát thương là số gốc (chưa nhân sức mạnh). Đòn khoá nằm sàn: máu mất mỗi giây.
+# - Cột counter dùng cho nhóm TRƯỚC MẶT và SAU LƯNG: khi đòn này đang được ra, người bị vật bấm trúng vùng đỏ
+#   thì phản bằng MỘT đòn ngẫu nhiên trong danh sách. Để trống = đòn này không bị counter.
+#   Chỉ dùng được tên các đòn nhóm TRƯỚC MẶT / SAU LƯNG (liệt kê ở cuối file).
+# - Độ dễ bị counter A (cột 4, nhóm TRƯỚC MẶT / SAU LƯNG): 1 = bình thường (độ dài 15), 0 = không bao giờ bị counter, 2 = vùng đỏ rộng gấp đôi.
+#   Vùng đỏ thực tế = A x (Kỹ thuật người phòng thủ / 50) x (0.5 nếu đòn tủ).
+# - Mô tả (cột 5) hiện trong màn tạo đô vật khi chọn đòn.
+# - Ném ra (cột 6, nhóm TRƯỚC MẶT / SAU LƯNG): true = đứng sát dây quay mặt ra ngoài lúc quật thì ném đối thủ ra ngoài
+#   (trong đài: 50% rơi xuống apron, 50% xuống sàn; trên apron quay ra ngoài: xuống sàn; quay vào trong: quật vào đài). false = không.
+
+[TRƯỚC MẶT (có cột counter)]
+Body Slam | 11 |  | 1 | Bế đối thủ ngang người rồi đập lưng xuống sàn. Đòn nền tảng của mọi đô vật. | true
+Suplex - Snap | 11 | Suplex - Snap; Suplex - Vertical; Suplex - Brainbuster; Suplex - Inverted; Front facelock - Headdrop | 1 | Kẹp cổ rồi giật ngược đối thủ ra sau, nhanh và gọn. | false
+Belly to belly - Throw | 9 | Belly to belly - Throw | 1 | Ôm bụng đối thủ, hất qua hông ném xuống sàn. | true
+Suplex - Vertical | 15 | Suplex - Snap; Suplex - Vertical; Suplex - Brainbuster; Suplex - Inverted; Front facelock - Headdrop | 1 | Nhấc đối thủ dốc ngược đầu lên trời, giữ thẳng rồi thả rơi xuống. | true
+Suplex - Brainbuster | 20 | Suplex - Snap; Suplex - Vertical; Suplex - Brainbuster; Suplex - Inverted; Front facelock - Headdrop | 1 | Dốc ngược đối thủ rồi quật đầu-vai xuống sàn thật mạnh. | false
+Suplex - Inverted | 14 | Suplex - Snap; Suplex - Vertical; Suplex - Brainbuster; Suplex - Inverted; Front facelock - Headdrop | 1 | Nhấc ngược đối thủ rồi ngả người ra sau quật xuống. | false
+Powerbomb | 16 | Hurricanrana | 1 | Vác đối thủ lên vai rồi dập mạnh lưng xuống sàn. | true
+Fireman Carry - Slam | 15 | Front facelock - Headdrop | 1 | Vác đối thủ ngang vai kiểu lính cứu hoả, xoay người rồi ném xuống. | false
+Front facelock - Headdrop | 16 | Belly to belly - Slam | 1 | Kẹp đầu đối thủ trước ngực, ngả ra sau cắm đầu xuống sàn (DDT). | false
+Snapmare - Facebuster | 14 |  | 1 | Quăng đối thủ qua vai ngồi xuống, rồi đập mặt vào đầu gối. | false
+Hurricanrana | 12 | Powerbomb; Powerbomb - Sitout | 1 | Nhảy lên cổ đối thủ, xoay người quăng họ qua đầu bằng hai chân. | false
+Press - Slam | 15 |  | 1 | Nâng đối thủ thẳng lên đỉnh đầu, đứng giữ vài giây rồi ném xuống. | true
+Belly to belly - Slam | 15 | Front facelock - Headdrop | 1 | Ôm eo, nhấc bổng rồi ngả người đập lưng đối thủ (Spinebuster). | false
+Piledriver - Sitout Driver | 20 |  | 1 | Kẹp đầu đối thủ giữa hai chân, ngồi phịch xuống cắm đầu xuống sàn. | false
+Shoulder - Kneeling Driver | 22 | Shoulder - Kneeling Driver | 1 | Vác đối thủ trên vai rồi quỳ gối, dập lưng-cổ xuống đầu gối (Tombstone). | false
+Powerbomb - Sitout | 18 | Hurricanrana | 1 | Nhấc đối thủ lên rồi ngồi phịch xuống, quật lưng họ xuống sàn. | false
+Snapmare - Takedown | 8 |  | 1 | Giật đối thủ qua vai quật ngồi xuống sàn. | false
+Snapmare - Sitout Jawbreaker | 14 |  | 1 | Quăng đối thủ qua vai, ngồi xuống đập hàm vào đầu gối. | false
+Body - Sitout Scoop Slam | 19 |  | 1 | Bế đối thủ lên cao ngược chân, ngồi phịch xuống đập lưng họ. | false
+Body - Fallaway Slam | 16 |  | 1 | Nhấc đối thủ rồi xoay quăng họ ra sau lưng mình. | true
+Body - Falling Powerslam | 17 |  | 1 | Bế ngang đối thủ rồi ngã thẳng về trước đè lên họ. | false
+Shoulder - Falling Powerslam | 18 | Shoulder - Kneeling Driver; Shoulder - Falling Powerslam; Shoulder - Sitout Side Powerslam; Shoulder - Sitout Driver | 1 | Vác đối thủ trên một vai rồi ngã thẳng ra, đè họ xuống sàn. | false
+Shoulder - Sitout Side Powerslam | 17 | Shoulder - Kneeling Driver; Shoulder - Falling Powerslam; Shoulder - Sitout Side Powerslam; Shoulder - Sitout Driver | 1 | Vác đối thủ trên vai, ngồi xuống quăng họ nằm ngửa bên cạnh. | false
+Shoulder - Sitout Driver | 22 | Shoulder - Kneeling Driver; Shoulder - Falling Powerslam; Shoulder - Sitout Side Powerslam; Shoulder - Sitout Driver | 1 | Vác đối thủ trên vai, ngồi xuống đập họ nằm úp rồi lật ngửa. | false
+Belly to belly - Overhead Suplex | 17 | Belly to belly - Throw; Belly to belly - Overhead Suplex; Belly to belly - Flapjack; Belly to belly - Bridge Suplex | 1 | Ôm bụng đối thủ, ngả ra sau quăng họ bay qua đầu. | false
+Belly to belly - Flapjack | 15 | Belly to belly - Throw; Belly to belly - Overhead Suplex; Belly to belly - Flapjack; Belly to belly - Bridge Suplex | 1 | Ôm bụng đối thủ, hất họ lên rồi úp mặt họ xuống sàn. | false
+Belly to belly - Bridge Suplex | 18 | Belly to belly - Throw; Belly to belly - Overhead Suplex; Belly to belly - Flapjack; Belly to belly - Bridge Suplex | 1 | Ôm bụng, ưỡn người cầu vồng quật đối thủ và giữ họ để ghim. | false
+Ripcord Clothesline | 7.5 |  | 1 | Kéo cổ tay đối thủ về, quật cánh tay vào cổ khiến họ lộn qua tay rồi ngã ngửa. | false
+Ripcord Knee Strike | 7.5 |  | 1 | Kéo đối thủ về phía mình rồi thúc gối vào mặt. | false
+Piledriver - Kneeling Driver | 10 |  | 1.33 | Nhấc ngược đối thủ rồi quỳ hai gối cắm đầu họ xuống sàn. | false
+Piledriver - Facebuster | 7.5 |  | 1 | Nhấc ngược đối thủ rồi thả đổ về trước, đập mặt và bụng xuống sàn. | false
+Piledriver - Sitout Facebuster | 7.5 |  | 1 | Nhấc ngược đối thủ rồi ngồi dạng chân, úp mặt họ xuống giữa hai chân. | false
+Back to belly - Kneeling Driver | 10 |  | 1.33 | Chui đầu vào háng, nhấc đối thủ dốc ngược sau lưng rồi quỳ gối cắm đầu họ xuống sàn. | false
+Back to belly - Sitout Driver | 10 |  | 1.33 | Nhấc đối thủ dốc ngược sau lưng rồi ngồi phịch xuống cắm đầu họ xuống sàn. | false
+Back to belly - Slam | 7.5 |  | 1 | Nhấc đối thủ dốc ngược sau lưng rồi quật họ qua đầu, đập lưng xuống sàn. | false
+Back to belly - Sitout Slam | 7.5 |  | 1 | Nhấc đối thủ sau lưng, quật qua đầu và ngồi phịch xuống đập lưng họ. | false
+Headlock - Takedown | 2.5 | Backdrop - Suplex; Backdrop - Driver; Backdrop - Spinout Powerbomb; Backdrop - Spinout Sitout Powerbomb; Backdrop - Facebuster; Backdrop - Sitout Facebuster | 0.33 | Kẹp đầu bên hông, quỳ xuống kéo đối thủ lộn ngửa xuống sàn. | false
+Headlock - Bulldog | 5 | Backdrop - Suplex; Backdrop - Driver; Backdrop - Spinout Powerbomb; Backdrop - Spinout Sitout Powerbomb; Backdrop - Facebuster; Backdrop - Sitout Facebuster | 0.67 | Kẹp đầu bên hông, nhảy lệch rồi ngồi xuống kéo mặt đối thủ đập sàn. | false
+Headlock - Driver | 7.5 | Backdrop - Suplex; Backdrop - Driver; Backdrop - Spinout Powerbomb; Backdrop - Spinout Sitout Powerbomb; Backdrop - Facebuster; Backdrop - Sitout Facebuster | 1 | Kẹp đầu bên hông, ngả người ra sau rồi cắm đầu đối thủ xuống sàn. | false
+Underhook - Suplex | 2.5 | Back to belly - Kneeling Driver; Back to belly - Sitout Driver; Back to belly - Slam; Back to belly - Sitout Slam | 0.33 | Kẹp đầu giữa đùi, nhấc ngược đối thủ rồi hất qua đầu ra sau. | true
+Underhook - Facebuster | 7.5 | Back to belly - Kneeling Driver; Back to belly - Sitout Driver; Back to belly - Slam; Back to belly - Sitout Slam | 1 | Kẹp đầu giữa đùi, nhấc ngược rồi quỳ xuống đập mặt đối thủ xuống sàn. | false
+Underhook - Sitout Facebuster | 7.5 | Back to belly - Kneeling Driver; Back to belly - Sitout Driver; Back to belly - Slam; Back to belly - Sitout Slam | 1 | Kẹp đầu giữa đùi, nhấc ngược rồi ngồi xuống đập mặt đối thủ xuống sàn. | false
+Underhook - Kneeling Piledriver | 10 | Back to belly - Kneeling Driver; Back to belly - Sitout Driver; Back to belly - Slam; Back to belly - Sitout Slam | 1.33 | Kẹp đầu giữa đùi, nhấc ngược rồi quỳ gối cắm đầu đối thủ xuống sàn. | false
+Underhook - Sitout Piledriver | 10 | Back to belly - Kneeling Driver; Back to belly - Sitout Driver; Back to belly - Slam; Back to belly - Sitout Slam | 1.33 | Kẹp đầu giữa đùi, nhấc ngược rồi ngồi phịch xuống cắm đầu đối thủ. | false
+Underhook - Powerbomb | 7.5 | Back to belly - Kneeling Driver; Back to belly - Sitout Driver; Back to belly - Slam; Back to belly - Sitout Slam | 1 | Kẹp đầu giữa đùi, nhấc đối thủ lên vai rồi dập lưng họ xuống sàn. | false
+Underhook - Sitout Powerbomb | 7.5 | Back to belly - Kneeling Driver; Back to belly - Sitout Driver; Back to belly - Slam; Back to belly - Sitout Slam | 1 | Kẹp đầu giữa đùi, nhấc đối thủ lên vai rồi ngồi xuống dập lưng họ. | false
+Side - Falling Slam | 7.5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam | 1 | Kéo đối thủ sang bên hông, nhấc nằm ngang rồi ngã sấp người đập lưng họ xuống sàn (Rock Bottom). | false
+Side - Slam | 5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam | 0.67 | Kéo đối thủ sang bên hông, nhấc lên rồi đứng quật lưng họ xuống sàn. | false
+Side - Sitout Slam | 5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam | 0.67 | Kéo đối thủ sang bên hông, nhấc lên rồi ngồi phịch xuống quật lưng họ (Side Effect). | false
+Side - Suplex | 5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam | 0.67 | Kéo đối thủ sang bên hông, nhấc lên rồi ngả người ra sau ném họ lộn qua. | false
+Side - Moonsault Slam | 7.5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam | 1 | Kéo đối thủ sang bên hông rồi cả hai cùng lộn ngược trên không, đập lưng đối thủ xuống sàn. | false
+
+[SAU LƯNG (có cột counter)]
+German Suplex | 16 | Snapmare - Takedown | 1 | Ôm eo từ phía sau, ngả ra sau quật đối thủ qua đầu. | true
+Electric Chair | 15 | Rear Leap - Seated Senton; Rear Leap - Reverse Hurricanrana | 1 | Vác đối thủ ngồi trên vai từ phía sau, rồi đập mạnh xuống. | true
+Rear Leap - Seated Senton | 5 | Electric Chair; Electric Chair - One-Wing Angel | 0.67 | Từ sau lưng bật nhảy lên, ngồi phịch lên lưng đối thủ đang gập người, ép họ úp mặt xuống sàn. | false
+Rear Leap - Reverse Hurricanrana | 7.5 | Electric Chair; Electric Chair - One-Wing Angel | 1 | Leo lên vai đối thủ từ phía sau, lộn ngược ra sau, dùng hai chân kẹp đầu quật họ xuống. | false
+Rear Leap - Front Roll Up | 5 | Electric Chair; Electric Chair - One-Wing Angel | 0.67 | Nhảy ngồi lên vai đối thủ từ phía sau rồi lộn về trước, cuộn đối thủ lăn theo (Victory Roll). | false
+Rear Facelock - Suplex | 5 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 0.67 | Khoá đầu ngược từ sau, nhấc đối thủ lộn ngược áp ngực rồi ngả ra sau ném họ. | false
+Rear Facelock - Falling Slam | 5 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 0.67 | Khoá đầu ngược từ sau, đổ người úp xuống, kéo đối thủ đập lưng xuống sàn. | false
+Rear Facelock - Sitout Slam | 5 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 0.67 | Khoá đầu ngược, nhấc đối thủ nằm ngang trước ngực rồi ngồi bệt quật xuống. | false
+Rear Facelock - Rolling Facebuster | 7.5 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 1 | Khoá đầu ngược, cả hai xoay một vòng như bánh xe rồi đập mặt đối thủ xuống sàn. | false
+Rear Facelock - Inverted DDT | 7.5 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 1 | Khoá đầu ngược, bật ngửa ra sau, cắm gáy và lưng trên của đối thủ xuống sàn. | false
+Spinning Ripcord - Rainmaker | 5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam | 0.67 | Nắm cổ tay giật xoay đối thủ quay lại rồi lao tới vung lariat (Rainmaker). | false
+Spinning Ripcord - Rain Trigger | 5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam | 0.67 | Giật xoay đối thủ quay lại rồi nhảy lên thúc gối vào mặt (Rain Trigger). | false
+Electric Chair - One-Wing Angel | 10 | Rear Leap - Seated Senton; Rear Leap - Reverse Hurricanrana; Rear Leap - Front Roll Up | 1.33 | Nhấc đối thủ ngồi lên vai, khoá đầu gập xuống rồi nhảy ngồi bệt, cắm vai gáy họ xuống sàn. | false
+Backdrop - Suplex | 5 | Headlock - Takedown; Headlock - Bulldog; Headlock - Driver | 0.67 | Ôm eo từ sau, nhấc bổng rồi ngả người ra sau quật đối thủ qua vai. | false
+Backdrop - Driver | 7.5 | Headlock - Takedown; Headlock - Bulldog; Headlock - Driver | 1 | Ôm eo từ sau, nhấc rồi ngả ra sau cắm đầu đối thủ xuống sàn. | false
+Backdrop - Spinout Powerbomb | 7.5 | Headlock - Takedown; Headlock - Bulldog; Headlock - Driver | 1 | Ôm eo từ sau, xoay đối thủ lên vai rồi dập lưng họ xuống sàn. | false
+Backdrop - Spinout Sitout Powerbomb | 7.5 | Headlock - Takedown; Headlock - Bulldog; Headlock - Driver | 1 | Ôm eo từ sau, xoay đối thủ lên vai rồi ngồi phịch xuống dập lưng họ. | false
+Backdrop - Facebuster | 5 | Headlock - Takedown; Headlock - Bulldog; Headlock - Driver | 0.67 | Ôm eo từ sau, nhấc rồi ném đối thủ về trước đập mặt xuống sàn. | false
+Backdrop - Sitout Facebuster | 7.5 | Headlock - Takedown; Headlock - Bulldog; Headlock - Driver | 1 | Ôm eo từ sau, nhấc rồi ngồi xuống ném đối thủ đập mặt xuống sàn. | false
+
+[NẰM SÀN - khoá (sát thương = máu mất mỗi giây)]
+Armbar | 4 |  |  | Khoá cánh tay đối thủ, kéo thẳng và bẻ ngược khớp khuỷu.
+Ankle Lock | 4 |  |  | Kẹp cổ chân đối thủ, xoắn mạnh gây đau khớp.
+Camel Clutch | 4 |  |  | Ngồi lên lưng đối thủ, kéo đầu họ ngửa ra sau.
+Figure Four Leglock | 4 |  |  | Vắt chân đối thủ thành số 4 rồi ép khớp gối và cổ chân.
+Front Facelock | 4 |  |  | Nằm đè lên đầu đối thủ úp, siết đầu họ bằng hai tay.
+
+[BIG ATTACK]
+Big Boot | 13 |  |  | Chạy tới đạp thẳng bàn chân vào mặt đối thủ.
+Front Dropkick | 12 |  |  | Bật người lên không, đá hai chân vào ngực đối thủ.
+Clothesline | 12 |  |  | Chạy tới vung cánh tay quét ngang cổ đối thủ.
+Spear | 7.5 |  |  | Chạy tới lao vai vào bụng đối thủ, đè họ ngã ngửa.
+Cross Body | 13 |  |  | Lao người ngang vào đối thủ, ép họ ngã nằm dưới mình.
+
+[ĐẬP ĐỐI THỦ NẰM]
+Elbow Drop | 9 |  |  | Đứng cạnh đối thủ nằm, ngả người giáng khuỷu tay xuống người.
+Body Splash | 10 |  |  | Nhảy lên ngả cả thân người đè xuống đối thủ nằm.
+Knee Drop | 9 |  |  | Bật lên rồi giáng đầu gối vào ngực đối thủ nằm.
+Swanton Bomb | 20 |  |  | Từ trên cao, lộn ngược về sau rồi rơi bụng xuống đối thủ nằm.
+Moonsault | 18 |  |  | Từ trên cao, lộn ngược về sau rồi rơi bụng xuống đối thủ nằm.
+
+[TỪ GÓC ĐÀI / APRON]
+Flying Elbow Drop | 17 |  |  | Nhảy từ góc đài, giáng khuỷu tay xuống đối thủ nằm.
+Big Splash | 18 |  |  | Nhảy từ góc đài, đè cả thân người lên đối thủ nằm.
+Missile Dropkick | 15 |  |  | Nhảy từ góc đài, đá hai chân vào đối thủ đang đứng.
+
+[ĐỐI THỦ NGỒI TRÊN DÂY]
+Superplex | 22 |  |  | Kéo đối thủ ngồi trên dây góc rồi quật cả hai xuống sàn.
+Frankensteiner | 20 |  |  | Kẹp cổ đối thủ ngồi trên dây góc bằng hai chân rồi lật họ xuống.
+
+# Tên các đòn dùng được trong cột counter (TRƯỚC MẶT + SAU LƯNG):
+#   Body Slam
+#   Suplex - Snap
+#   Belly to belly - Throw
+#   Suplex - Vertical
+#   Suplex - Brainbuster
+#   Suplex - Inverted
+#   Powerbomb
+#   Fireman Carry - Slam
+#   Front facelock - Headdrop
+#   Snapmare - Facebuster
+#   Hurricanrana
+#   Press - Slam
+#   Belly to belly - Slam
+#   Piledriver - Sitout Driver
+#   Shoulder - Kneeling Driver
+#   Powerbomb - Sitout
+#   Snapmare - Takedown
+#   Snapmare - Sitout Jawbreaker
+#   Body - Sitout Scoop Slam
+#   Body - Fallaway Slam
+#   Body - Falling Powerslam
+#   Shoulder - Falling Powerslam
+#   Shoulder - Sitout Side Powerslam
+#   Shoulder - Sitout Driver
+#   Belly to belly - Overhead Suplex
+#   Belly to belly - Flapjack
+#   Belly to belly - Bridge Suplex
+#   Ripcord Clothesline
+#   Ripcord Knee Strike
+#   Piledriver - Kneeling Driver
+#   Piledriver - Facebuster
+#   Piledriver - Sitout Facebuster
+#   Back to belly - Kneeling Driver
+#   Back to belly - Sitout Driver
+#   Back to belly - Slam
+#   Back to belly - Sitout Slam
+#   Backdrop - Suplex
+#   Backdrop - Driver
+#   Backdrop - Spinout Powerbomb
+#   Backdrop - Spinout Sitout Powerbomb
+#   Backdrop - Facebuster
+#   Backdrop - Sitout Facebuster
+#   Headlock - Takedown
+#   Headlock - Bulldog
+#   Headlock - Driver
+#   Underhook - Suplex
+#   Underhook - Facebuster
+#   Underhook - Sitout Facebuster
+#   Underhook - Kneeling Piledriver
+#   Underhook - Sitout Piledriver
+#   Underhook - Powerbomb
+#   Underhook - Sitout Powerbomb
+#   Side - Falling Slam
+#   Side - Slam
+#   Side - Sitout Slam
+#   Side - Suplex
+#   Side - Moonsault Slam
+#   German Suplex
+#   Electric Chair
+#   Rear Leap - Seated Senton
+#   Rear Leap - Reverse Hurricanrana
+#   Rear Leap - Front Roll Up
+#   Rear Facelock - Suplex
+#   Rear Facelock - Falling Slam
+#   Rear Facelock - Sitout Slam
+#   Rear Facelock - Rolling Facebuster
+#   Rear Facelock - Inverted DDT
+#   Spinning Ripcord - Rainmaker
+#   Spinning Ripcord - Rain Trigger
+#   Electric Chair - One-Wing Angel
+
+[ĐÒN MỚI - TỰ THÊM VÀO]
+Electric Chair - One-Winged Angel | 10 | Rear Leap - Seated Senton; Rear Leap - Reverse Hurricanrana; Rear Leap - Front Roll Up | 1.33 | Nhấc đối thủ ngồi lên vai, khoá đầu gập xuống rồi nhảy ngồi bệt, cắm vai gáy họ xuống sàn. | false
+
+[ĐÒN MỚI - TỰ THÊM VÀO]
+Gutwrench - Suplex | 5 | Gutwrench - Suplex; Gutwrench - Powerbomb; Gutwrench - Sitout Powerbomb; Gutwrench - Piledriver; Reverse Shoulder - Sitout Piledriver; Reverse Shoulder - Kneeling Piledriver; Reverse Shoulder - Slam; Reverse Shoulder - Sitout Slam | 0.67 |  | false
+Gutwrench - Powerbomb | 7.5 | Gutwrench - Suplex; Gutwrench - Powerbomb; Gutwrench - Sitout Powerbomb; Gutwrench - Piledriver; Reverse Shoulder - Sitout Piledriver; Reverse Shoulder - Kneeling Piledriver; Reverse Shoulder - Slam; Reverse Shoulder - Sitout Slam | 1 |  | true
+Gutwrench - Sitout Powerbomb | 7.5 | Gutwrench - Suplex; Gutwrench - Powerbomb; Gutwrench - Sitout Powerbomb; Gutwrench - Piledriver; Reverse Shoulder - Sitout Piledriver; Reverse Shoulder - Kneeling Piledriver; Reverse Shoulder - Slam; Reverse Shoulder - Sitout Slam | 1 |  | false
+Gutwrench - Piledriver | 7.5 | Gutwrench - Suplex; Gutwrench - Powerbomb; Gutwrench - Sitout Powerbomb; Gutwrench - Piledriver; Reverse Shoulder - Sitout Piledriver; Reverse Shoulder - Kneeling Piledriver; Reverse Shoulder - Slam; Reverse Shoulder - Sitout Slam | 1 |  | false
+Reverse Shoulder - Sitout Piledriver | 10 | Hurricanrana | 1.33 |  | false
+Reverse Shoulder - Kneeling Piledriver | 10 | Hurricanrana | 1.33 |  | false
+Reverse Shoulder - Slam | 7.5 | Hurricanrana | 1 |  | true
+Reverse Shoulder - Sitout Slam | 7.5 | Hurricanrana | 1 |  | false
+Small Package | 0 |  | 1 |  | false
+Schoolboy Roll-up | 0 |  | 1 |  | false
+Crucifix Pin | 0 |  | 1 |  | false
+Crucifix Driver | 0 |  | 1 |  | false
+Mounted Punches | 12 |  |  | 
+Shoulder Barge | 8 |  |  | 
+Stinger Splash | 10 |  |  | 
+Hip Attack | 10 |  |  | 
+Cannonball | 15 |  |  | 
+
+[ĐÒN MỚI - TỰ THÊM VÀO]
+Jumping - DDT | 7.5 | Choke - Slam; Choke - Sitout Slam; Choke - Powerbomb; Choke - Sitout Powerbomb | 1 |  | false
+Jumping - Double Knee Facebreaker | 7.5 | Choke - Slam; Choke - Sitout Slam; Choke - Powerbomb; Choke - Sitout Powerbomb | 1 |  | false
+Jumping - Sitout Facebuster | 5 | Choke - Slam; Choke - Sitout Slam; Choke - Powerbomb; Choke - Sitout Powerbomb | 0.67 |  | false
+Jumping - Facebuster | 7.5 | Choke - Slam; Choke - Sitout Slam; Choke - Powerbomb; Choke - Sitout Powerbomb | 1 |  | false
+Choke - Slam | 7.5 | Jumping - DDT; Jumping - Double Knee Facebreaker; Jumping - Sitout Facebuster; Jumping - Facebuster | 1 |  | true
+Choke - Sitout Slam | 7.5 | Jumping - DDT; Jumping - Double Knee Facebreaker; Jumping - Sitout Facebuster; Jumping - Facebuster | 1 |  | true
+Choke - Powerbomb | 7.5 | Jumping - DDT; Jumping - Double Knee Facebreaker; Jumping - Sitout Facebuster; Jumping - Facebuster | 1 |  | true
+Choke - Sitout Powerbomb | 7.5 | Jumping - DDT; Jumping - Double Knee Facebreaker; Jumping - Sitout Facebuster; Jumping - Facebuster | 1 |  | true
+Legsweep - Forward | 5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam; Legsweep - Forward; Legsweep - Facebuster; Legsweep - Swinging Facebuster | 0.67 |  | false
+Legsweep - Facebuster | 7.5 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam; Legsweep - Forward; Legsweep - Facebuster; Legsweep - Swinging Facebuster | 1 |  | false
+Legsweep - Swinging Facebuster | 10 | Ripcord Clothesline; Ripcord Knee Strike; Side - Falling Slam; Side - Slam; Side - Sitout Slam; Side - Suplex; Side - Moonsault Slam; Legsweep - Forward; Legsweep - Facebuster; Legsweep - Swinging Facebuster | 1.33 |  | false
+Argentine - Powerbomb | 7.5 | Rear Facelock - Suplex; Rear Facelock - Falling Slam; Rear Facelock - Sitout Slam; Rear Facelock - Rolling Facebuster; Rear Facelock - Inverted DDT | 1 |  | true
+Argentine - Sitout Powerbomb | 7.5 | Rear Facelock - Suplex; Rear Facelock - Falling Slam; Rear Facelock - Sitout Slam; Rear Facelock - Rolling Facebuster; Rear Facelock - Inverted DDT | 1 |  | false
+Argentine - Piledriver | 10 | Rear Facelock - Suplex; Rear Facelock - Falling Slam; Rear Facelock - Sitout Slam; Rear Facelock - Rolling Facebuster; Rear Facelock - Inverted DDT | 1.33 |  | false
+Argentine - Driver | 10 | Rear Facelock - Suplex; Rear Facelock - Falling Slam; Rear Facelock - Sitout Slam; Rear Facelock - Rolling Facebuster; Rear Facelock - Inverted DDT | 1.33 |  | false
+Argentine - Sitout Facebuster | 7.5 | Rear Facelock - Suplex; Rear Facelock - Falling Slam; Rear Facelock - Sitout Slam; Rear Facelock - Rolling Facebuster; Rear Facelock - Inverted DDT | 1 |  | false
+Argentine - Facebuster | 5 | Rear Facelock - Suplex; Rear Facelock - Falling Slam; Rear Facelock - Sitout Slam; Rear Facelock - Rolling Facebuster; Rear Facelock - Inverted DDT | 0.67 |  | true
+Argentine - Wheelbarrow Sitout Facebuster | 7.5 | Rear Facelock - Suplex; Rear Facelock - Falling Slam; Rear Facelock - Sitout Slam; Rear Facelock - Rolling Facebuster; Rear Facelock - Inverted DDT | 1 |  | false
+Full Nelson - Suplex | 10 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 1.33 |  | true
+Full Nelson - Facebuster | 7.5 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 1 |  | false
+Full Nelson - Sitout Slam | 7.5 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 1 |  | false
+Full Nelson - Slam | 7.5 | Snapmare - Facebuster; Snapmare - Takedown; Snapmare - Sitout Jawbreaker | 1 |  | true
+
+[ĐÒN MỚI - TỰ THÊM VÀO]
+Running - Cross Body | 5 | Body Slam; Body - Sitout Scoop Slam; Body - Fallaway Slam; Body - Falling Powerslam | 1 |  | false
+Running - Hurricanrana | 5 | Powerbomb; Powerbomb - Sitout | 1 |  | false
+Running - Slingblade | 5 | Ripcord Clothesline; Ripcord Knee Strike | 1 |  | false
+Running - Sunset Flip | 5 | Back to belly - Kneeling Driver; Back to belly - Sitout Driver; Back to belly - Slam; Back to belly - Sitout Slam | 1 |  | false
+Running - Jumping Stomp | 5 | Choke - Slam; Choke - Sitout Slam; Choke - Powerbomb; Choke - Sitout Powerbomb | 1 |  | false
+Running - Jumping Double Stomp | 5 | Choke - Slam; Choke - Sitout Slam; Choke - Powerbomb; Choke - Sitout Powerbomb | 1 |  | false
+Running - Jumping Double Knee | 5 | Choke - Slam; Choke - Sitout Slam; Choke - Powerbomb; Choke - Sitout Powerbomb | 1 |  | false
+Running - Tornado DDT | 5 | Belly to belly - Throw; Belly to belly - Overhead Suplex; Belly to belly - Flapjack; Belly to belly - Bridge Suplex | 1 |  | false
+Running - Blockbuster | 5 |  | 1 |  | false

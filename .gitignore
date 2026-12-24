@@ -1,0 +1,52 @@
+# Unity tu tao lai duoc, khong dua len
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Ban build va file cai dat
+/[Bb]uild/
+/[Bb]uilds/
+/WEBDEMO-PLAY/
+*.apk
+*.aab
+*.unitypackage
+
+# File zip goc da giai nen vao Assets (1 file 129 MB, GitHub chi nhan toi da 100 MB)
+/*.zip
+
+# File du an cua Visual Studio / Rider (Unity tu tao)
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+
+# Khoa ky ung dung va thong tin rieng: KHONG dua len
+*.keystore
+*.jks
+*.p12
+.env
+
+# Thu muc Blender (file nguon, rat nang). Muon dua len thi xoa dong duoi
+/Blender/
+
+# Rac he dieu hanh / Python
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
+*.blend1

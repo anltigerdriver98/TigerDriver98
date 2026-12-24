@@ -1,0 +1,14 @@
+# Tự ghi bởi Editor/WrestlerAssetImport.cs - danh sách ảnh chất liệu (MAT_) / hoạ tiết (PAT_) của quần
+MAT_Flame
+MAT_Japan
+MAT_Jeans
+MAT_Military
+MAT_Plain
+MAT_Spot
+MAT_Stripe
+MAT_Suits
+PAT_Eagle
+PAT_Kawada
+PAT_None
+PAT_Square
+PAT_Wing

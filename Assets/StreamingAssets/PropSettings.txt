@@ -1,0 +1,43 @@
+# SỐ LIỆU ĐỒ VẬT (u36, u42). Mỗi dòng: Tên = số. Sửa số rồi lưu, bấm R hoặc VÀO TRẬN để áp dụng.
+# Dòng bắt đầu bằng # là ghi chú. Xoá file này thì game tạo lại số mặc định.
+# sát thương gốc, nhân Sức mạnh/50 (u42: ghế gập)
+Ghế - sát thương = 14
+# trúng: Thăng bằng tụt thêm (ngoài phần tụt theo sát thương); hết Thăng bằng thì ngã
+Ghế - Thăng bằng tụt = 90
+Ghế - tầm vung (m) = 1.7
+# 1 = như thường (dùng cho mọi vũ khí)
+Ghế - tốc độ đi khi cầm (x) = 0.9
+# hết máu thì bàn sập rồi mờ dần (u49: 60 -> 12, một đòn vật là vỡ; bàn vỡ đúng lúc đòn chạm)
+Bàn - máu = 12
+# người dính đòn trên bàn mất thêm % sát thương
+Bàn - thêm sát thương (%) = 50
+# đứng trên bàn bị đánh ngã / bị kéo chân
+Bàn - ngã khỏi bàn: bàn mất máu = 10
+# nhảy từ góc đài / apron / bàn khác xuống người nằm trên bàn
+Bàn - nhảy từ trên cao: bàn mất máu (x) = 3
+Bàn - tốc độ đi khi khiêng (x) = 0.6
+Bàn - kéo chân: người mất máu = 6
+# u42: tốc độ hoạt ảnh vung (1 = như trong Blender)
+Ghế - tốc độ vung (x) = 1
+# Kendo: nhanh, sát thương nhỏ
+Kendo - sát thương = 6
+Kendo - Thăng bằng tụt = 40
+Kendo - tầm vung (m) = 1.9
+Kendo - tốc độ vung (x) = 1.25
+# Búa: chậm, trúng là ngã
+Búa - sát thương = 22
+Búa - Thăng bằng tụt = 200
+Búa - tầm vung (m) = 1.6
+Búa - tốc độ vung (x) = 0.85
+# Nắp thùng: nhẹ
+Nắp thùng - sát thương = 5
+Nắp thùng - Thăng bằng tụt = 30
+Nắp thùng - tầm vung (m) = 1.3
+Nắp thùng - tốc độ vung (x) = 1.2
+# Bàn kính: ít máu, thường vỡ ngay
+Bàn kính - máu = 6
+# người dính đòn trên bàn kính mất thêm % sát thương
+Bàn kính - thêm sát thương (%) = 100
+# Bàn bình luận: cố định ở lối đi, không khiêng được
+Bàn bình luận - máu = 30
+Thùng rác - tốc độ đi khi khiêng (x) = 0.75
